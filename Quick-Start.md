@@ -40,7 +40,7 @@ final MaskedTextChangedListener listener = MaskedTextChangedListener.Companion.i
     "+7 ([000]) [000]-[00]-[00]",
     new MaskedTextChangedListener.ValueListener() {
         @Override
-        public void onTextChanged(boolean maskFilled, @NonNull final String extractedValue) {
+        public void onTextChanged(boolean maskFilled, @NonNull final String extractedValue, @NonNull final String formattedValue) {
             Log.d("TAG", extractedValue);
             Log.d("TAG", String.valueOf(maskFilled));
         }
