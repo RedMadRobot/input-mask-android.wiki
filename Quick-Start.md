@@ -62,4 +62,4 @@ editText.onFocusChangeListener = listener
 
 All set. Run.
 
-Sample project is located under under [`/app`](https://github.com/RedMadRobot/input-mask-android/tree/master/app).
+Sample project is located under the [`/app`](https://github.com/RedMadRobot/input-mask-android/tree/master/app).
