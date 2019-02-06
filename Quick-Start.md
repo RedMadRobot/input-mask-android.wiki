@@ -33,7 +33,7 @@ editText.setKeyListener(DigitsKeyListener.getInstance("1234567890+-() "));
 Then wire it up with the corresponding `EditText` like this:
 
 ```java
-final EditText editText = findViewById(R.id.prefix_edit_text);
+final EditText editText = findViewById(R.id.edit_text);
 
 final MaskedTextChangedListener listener = MaskedTextChangedListener.Companion.installOn(
     editText,
