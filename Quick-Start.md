@@ -23,7 +23,7 @@ editText.setKeyListener(DigitsKeyListener.getInstance("1234567890+-() "));
 
 <details>
 <summary>I wanna know why</summary>
-  <a href="https://github.com/RedMadRobot/input-mask-android/blob/master/inputmask/src/main/kotlin/com/redmadrobot/inputmask/MaskedTextChangedListener.kt#L173">Here</a>, our
+  <a href="https://github.com/RedMadRobot/input-mask-android/blob/master/inputmask/src/main/kotlin/com/redmadrobot/inputmask/MaskedTextChangedListener.kt#L189">Here</a>, our
   library uses an <b>Editable</b> variable, which accepts only pre-registered characters from the corresponding input type. Specifying the input type is pretty much the only way to 
   set the onscreen keyboard type. Numeric keyboard doesn't allow special characters like "(" or space. Thus, you'll end up with an <b>IndexOutOfBoundsException</b> crash. 
 </details>
