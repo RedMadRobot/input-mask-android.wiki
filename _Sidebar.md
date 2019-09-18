@@ -5,4 +5,5 @@
 * [1.1 Custom Notations](https://github.com/RedMadRobot/input-mask-android/wiki/1.1-Custom-Notations)
 * [2. Text Field Listener](https://github.com/RedMadRobot/input-mask-android/wiki/2.-Text-Field-Listener)
 * [2.1 Affine Masks](https://github.com/RedMadRobot/input-mask-android/wiki/2.1-Affine-Masks)
+* [2.2 Right to Left & Digit Grouping](https://github.com/RedMadRobot/input-mask-android/wiki/2.2-Right-to-Left-&-Digit-Grouping)
 * [Cookbook](https://github.com/RedMadRobot/input-mask-android/blob/master/Documentation/COOKBOOK.md)
