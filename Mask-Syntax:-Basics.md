@@ -1,4 +1,68 @@
-Basic mask syntax includes placeholder blocks for valuable symbols, constant blocks for valuable symbols and constant blocks for separators.
+The library uses its own syntax for input masking patterns, each pattern is essentially a string with special characters.
+
+Patterns describe which parts of the input are arbitrary, and which are constant.
+
+Patterns also describe which parts of the input are valuable, and which are there just for the user's convenience.
+
+So, for instance, imagine your app has a field for a phone number:
+
+```
++1 (098) 765-43-21
+```
+
+The API behind the app awaits a phone number including the country code:
+
+```json
+{
+    "phone": "+10987654321"
+}
+```
+
+A mask for such a field would be:
+
+```
+{+1} ([000]) [000]-[00]-[00]
+```
+
+Country code, brackets, spaces and dashes are constant:
+
+```
++1 (   )    -  -  
+```
+
+User-entered digits are arbitrary:
+
+```
+    098  765 43 21
+```
+
+At the same time, user-entered digits and the country code are valuable:
+
+```
++1  098  765 43 21
+```
+
+Each time the text field is edited, you'll be able to get valuable parts of the string separately from everything else.
+
+```
+KeyPressed    Output                Extracted
+
+%tap%         +1                    +1
+0             +1 (0                 +10
+9             +1 (09                +109
+8             +1 (098)              +1098
+7             +1 (098) 7            +10987
+6             +1 (098) 76           +109876
+5             +1 (098) 765-         +1098765
+4             +1 (098) 765-4        +10987654
+3             +1 (098) 765-43-      +109876543
+2             +1 (098) 765-43-2     +1098765432
+1             +1 (098) 765-43-21    +10987654321
+```
+
+The valuable arbitrary parts of the string are called "_placeholder blocks_".  
+The valuable constant parts are called "_constant blocks_".  
+Other parts are just called "_separators_".
 
 ## Placeholder blocks
 
